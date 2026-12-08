@@ -12,7 +12,7 @@ import {
 import { useApp } from '../context/AppContext.jsx'
 import { validate, required, email } from '../utils/validators.js'
 
-const API_URL = 'http://localhost:5000/api/contact'
+const API_URL = 'https://event-yw9j.onrender.com/api/contact'
 
 const CONTACT_INFO = {
   address: 'Your College / Project Address',
