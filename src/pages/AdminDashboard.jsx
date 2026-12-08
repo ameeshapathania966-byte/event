@@ -7,7 +7,7 @@ import {
 
 import { useApp } from '../context/AppContext.jsx'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://event-yw9j.onrender.com/api'
 
 const emptyForm = {
   title: '', description: '', category: '', date: '', time: '', location: '',
