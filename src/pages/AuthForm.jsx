@@ -9,7 +9,7 @@ import {
   email
 } from '../utils/validators.js'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://event-yw9j.onrender.com/api'
 
 export default function AuthForm({ mode }) {
   const isLogin = mode === 'login'
