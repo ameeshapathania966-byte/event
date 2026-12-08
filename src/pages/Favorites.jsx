@@ -10,7 +10,7 @@ import EventCard from '../components/EventCard/EventCard.jsx'
 import { useApp } from '../context/AppContext.jsx'
 
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://event-yw9j.onrender.com/api'
 
 
 export default function Favorites() {
