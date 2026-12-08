@@ -7,7 +7,7 @@ import SearchBar from '../components/SearchBar/SearchBar.jsx'
 import CategoryFilter from '../components/CategoryFilter/CategoryFilter.jsx'
 import { SkeletonGrid } from '../components/Loader/Loader.jsx'
 
-const API_URL = 'http://localhost:5000/api/events'
+const API_URL = 'https://event-yw9j.onrender.com/api/events'
 
 const sorters = {
   date: (a, b) =>
