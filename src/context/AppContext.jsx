@@ -217,7 +217,7 @@ export function AppProvider({ children }) {
         setFavoritesLoading(true)
 
         const response = await fetch(
-          'http://localhost:5000/api/favorites/my',
+          'https://event-yw9j.onrender.com/api/favorites/my',
           {
             method: 'GET',
 
@@ -338,7 +338,7 @@ export function AppProvider({ children }) {
         if (has) {
 
           const response = await fetch(
-            `http://localhost:5000/api/favorites/${eventId}`,
+            `https://event-yw9j.onrender.com/favorites/${eventId}`,
             {
               method: 'DELETE',
 
@@ -385,7 +385,7 @@ export function AppProvider({ children }) {
         else {
 
           const response = await fetch(
-            `http://localhost:5000/api/favorites/${eventId}`,
+            `https://event-yw9j.onrender.com/favorites/${eventId}`,
             {
               method: 'POST',
 
