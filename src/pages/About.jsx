@@ -15,7 +15,7 @@ import {
 
 import { SectionHead } from './Home.jsx'
 
-const API_URL = 'http://localhost:5000/api'
+const API_URL = 'https://event-yw9j.onrender.com/api'
 
 const features = [
   {
