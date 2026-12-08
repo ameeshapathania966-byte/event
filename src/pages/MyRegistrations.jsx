@@ -14,7 +14,7 @@ import { useApp } from '../context/AppContext.jsx'
 
 
 const API_URL =
-  'http://localhost:5000/api/registrations'
+  'https://event-yw9j.onrender.com/api/registrations'
 
 const REVIEW_API =
   'http://localhost:5000/api/reviews'
