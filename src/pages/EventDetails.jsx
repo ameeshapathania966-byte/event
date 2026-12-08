@@ -36,7 +36,7 @@ import {
 import NotFound from './NotFound.jsx'
 
 
-const API_URL = 'http://localhost:5000/api/events'
+const API_URL = 'https://event-yw9j.onrender.com/api/events'
 const REGISTRATION_API =
   'http://localhost:5000/api/registrations'
 
