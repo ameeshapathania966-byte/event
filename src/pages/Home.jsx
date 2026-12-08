@@ -28,11 +28,11 @@ import { banner, avatar } from '../utils/img.js'
 // API URLS
 // ==========================================
 
-const EVENTS_API = 'http://localhost:5000/api/events'
+const EVENTS_API = 'https://event-yw9j.onrender.com/api/events'
 
-const STATS_API = 'http://localhost:5000/api/stats'
+const STATS_API = 'https://event-yw9j.onrender.com/api/stats'
 
-const REVIEWS_API = 'http://localhost:5000/api/reviews'
+const REVIEWS_API = 'https://event-yw9j.onrender.com/api/reviews'
 
 
 // ==========================================
