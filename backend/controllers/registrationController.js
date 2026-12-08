@@ -1,5 +1,5 @@
 const Registration = require("../models/Registration");
-const User = require("../models/user");
+const User = require("../models/User");
 const Event = require("../models/Event");
 
 
